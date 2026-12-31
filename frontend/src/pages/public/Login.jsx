@@ -142,6 +142,7 @@ function Login() {
               </label>
               <input
                 type="email"
+                autoComplete="username"
                 id="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
@@ -161,6 +162,7 @@ function Login() {
               </label>
               <input
                 type="password"
+                autoComplete="current-password"
                 id="password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}

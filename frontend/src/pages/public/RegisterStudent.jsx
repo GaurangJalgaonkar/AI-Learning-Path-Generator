@@ -63,6 +63,7 @@ const RegisterStudent = () => {
               Full Name
             </label>
             <input
+              autoComplete="name"
               className="w-full bg-slate-800 border border-slate-700 text-slate-100 placeholder-slate-500 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400/50 focus:border-amber-400/60 transition-all duration-200"
               value={name}
               onChange={(e) => setName(e.target.value)}
@@ -77,6 +78,7 @@ const RegisterStudent = () => {
             </label>
             <input
               type="email"
+              autoComplete="email"
               className="w-full bg-slate-800 border border-slate-700 text-slate-100 placeholder-slate-500 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400/50 focus:border-amber-400/60 transition-all duration-200"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
@@ -91,6 +93,7 @@ const RegisterStudent = () => {
             </label>
             <input
               type="password"
+              autoComplete="new-password"
               className="w-full bg-slate-800 border border-slate-700 text-slate-100 placeholder-slate-500 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400/50 focus:border-amber-400/60 transition-all duration-200"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
