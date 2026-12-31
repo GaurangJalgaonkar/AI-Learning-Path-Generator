@@ -193,10 +193,10 @@ export const getVerifyEmailHtml = ({ email, token }) => {
   const baseUrl = process.env.FRONTEND_URL || "http://localhost:5173";
 
   const verifyUrl = `${baseUrl.replace(/\/+$/, "")}/token/${encodeURIComponent(
-    token
+    token,
   )}`;
 
-  //http://localhost:5173/token/dasfjnfhvvbbgsnjfndjk
+  //http://import.meta.env.VITE_SERVER_URL/token/dasfjnfhvvbbgsnjfndjk
 
   const html = `<!DOCTYPE html> 
 <html lang="en"> 

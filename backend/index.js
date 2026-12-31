@@ -57,6 +57,10 @@ try {
 
 // ── Express App ───────────────────────────────────────
 const app = express();
+// Root route
+app.get("/", (req, res) => {
+  res.status(200).send("Backend is running successfully!");
+});
 
 // ── Middlewares ───────────────────────────────────────
 app.use(express.json());
